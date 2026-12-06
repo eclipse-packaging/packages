@@ -19,11 +19,11 @@
   </packageMetaData>
   <MoreInfo>
   <NewAndNoteworthy
-    url="https://eclipse.dev/eclipse/news/4.42/"
+    url="https://eclipse.dev/eclipse/news/4.43/"
     project="Eclipse Platform" />
   </MoreInfo>
 
   <!-- name, the name of the product, used in naming the created files. -->
-  <product name="eclipse-dsl-2026-12-R" />
+  <product name="eclipse-dsl-2027-03-M1" />
 
 </configuration>
