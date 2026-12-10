@@ -110,6 +110,8 @@
                   <fileNames>
                     <fileName>Eclipse.app</fileName>
                   </fileNames>
+                  <retryLimit>5</retryLimit>
+                  <retryTimer>60</retryTimer>
                   <timeoutMillis>600000</timeoutMillis> <!-- 10 min -->
                   <entitlements>${project.basedir}/../../releng/org.eclipse.epp.config/macos/product.entitlements</entitlements>
                 </configuration>
