@@ -48,6 +48,19 @@ For implementation details refer to [EPP Issue #27](https://github.com/eclipse-p
 
 - With [Eclipse Mylyn](https://eclipse.dev/mylyn/)'s return to the SimRel train Mylyn features have also been added back to all the EPPs, except Eclipse IDE for Java and DSL Developers.
 
+## 2027-03
+
+The packages now use
+```
+-Dorg.eclipse.equinox.p2.ecf.filetransfer.httpProvider=httpclient5
+```
+instead of 
+```
+-Dorg.eclipse.ecf.provider.filetransfer.excludeContributors=org.eclipse.ecf.provider.filetransfer.httpclientjava
+```
+to specifying using the older backend provider.
+
+
 ## Prior to 2023-06
 
 This Changelog was introduced for release 2023-09 and backfilled to 2023-06.
