@@ -61,7 +61,7 @@
                 <jvmArg>-Xms256M</jvmArg>
                 <jvmArg>-Xmx2048M</jvmArg>
                 <jvmArg>-Duser.home=${project.build.directory}</jvmArg>
-                <jvmArg>-Dorg.eclipse.ecf.provider.filetransfer.excludeContributors=org.eclipse.ecf.provider.filetransfer.httpclientjava</jvmArg>
+                <jvmArg>-Dorg.eclipse.equinox.p2.ecf.filetransfer.httpProvider=httpclient5</jvmArg>
                 <jvmArg>-Dpackages.clone.location.uri=${project.baseUri}/../../..</jvmArg>
                 <jvmArg>-Dsimrel.uri=${eclipse.simultaneous.release.repository}</jvmArg>
                 <jvmArg>-Djustj.jres.uri=${justj.jres.repository}</jvmArg>
